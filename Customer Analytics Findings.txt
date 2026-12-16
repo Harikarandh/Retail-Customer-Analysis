@@ -1,0 +1,65 @@
+CUSTOMER ANALYTICS Project Findings, Business Recommendations and
+Conclusion
+
+1.  PROJECT FINDINGS
+
+	1.1 Purchase Category Clothing has the highest number of customer purchase records, with 1,737 (44.5%). Accessories follows with 1,240 records 	  	    (31.8%).
+
+	1.2 Customer Gender Male customers represent 68% of the records (2,652), while female customers represent 32% (1,248).
+
+	1.3 Seasonal Purchases Spring has the highest number of customer records, with 999. Fall records the highest purchase value at $60,053, while Summer 	    records the lowest purchase value at $55,777.
+
+	1.4 Subscription Status There are 1,053 subscribed customers, representing approximately 27% of the total 3,900 customers.
+
+	1.5 Payment Method PayPal is the most frequently used payment method, with 679 customer records.
+
+	1.6 Customer Reviews The average review rating is 3.75 out of 5.Footwear has the highest average category rating at 3.79, while Clothing
+	    has the lowest at 3.72.
+
+	1.7 Discounts and Promotional Codes Approximately 43% of customer records show discount usage, and approximately 43% show promotional-code
+	    usage.
+
+2.  BUSINESS RECOMMENDATIONS
+
+	2.1 Improve Subscription Engagement Encourage non-subscribed customers to join the subscription program through relevant benefits, loyalty
+	    rewards and targeted offers.
+
+	2.2 Focus on Popular Categories Continue monitoring demand for Clothing and Accessories, while reviewing other categories to identify
+	    opportunities for improvement.
+
+	2.3 Use Seasonal Campaigns Plan marketing campaigns around seasonal purchasing patterns. Review the higher purchase value recorded in Fall
+	    and investigate which products or customer groups contribute to it.
+
+	2.4 Strengthen Customer Experience Monitor customer ratings across categories and investigate the reasons behind lower ratings,
+	    particularly in Clothing. Use customer feedback to improve products and service.
+
+	2.5 Review Payment Preferences Ensure that popular payment methods such as PayPal are supported smoothly, while continuing to monitor other
+	    payment options.
+
+	2.6 Evaluate Discounts and Promotions Assess whether discounts and promotional codes are associated with higher purchase activity. Use
+	    targeted offers and review their performance.
+
+3.  CONCLUSION
+
+	The Customer Analytics project analyzes customer purchasing patterns, product categories, customer demographics, seasonal activity, payment methods, 	subscription status and customer reviews.
+
+	The analysis shows that Clothing has the highest number of purchase records, male customers form the larger share of the dataset, and Spring has the 	highest number of customer records. Fall records the highest total purchase value. The average customer review rating is 3.75 out of 5, while 	approximately 27% of customers are subscribed.
+
+	These findings can help a business understand customer behaviour, identify popular categories and payment preferences, improve customer 	satisfaction, and plan more focused marketing and subscription strategies.
+
+4.  KEY INSIGHTS FOR THE POWER BI DASHBOARD
+
+	Total Customers: 3,900
+   	Total Purchase Value: $233,097
+   	Average Purchase Amount: $59.77
+   	Average Review Rating: 3.75 / 5
+   	Subscription Rate: Approximately 27%
+   	Average Customer Age: 44.07 years
+   	Largest Category by Number of Records: Clothing (1,737)
+   	Largest Season by Number of Records: Spring (999)
+   	Highest Purchase Value by Season: Fall ($60,053)
+   	Most Frequently Used Payment Method: PayPal (679 records)
+
+DATA NOTE
+
+	The dataset does not contain a transaction date column. Therefore, monthly or yearly sales trends cannot be analyzed from the available data. The 	figures above describe this dataset and should not be treated as proof of wider company-wide customer behaviour.
